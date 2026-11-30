@@ -16,8 +16,11 @@
 </p>
 
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahnaf-hasan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
+
+
 ## 🚀 About Me
-- 🌱 I’m currently learning **Malware Analysis**  
+- ⚡ I’m currently learning **System Architecture**  
 - 💬 Open to discussions on **Cybersecurity, IT Audit, SOC & AI**   
 - ⚡ *I love learning new things and turning every challenge into an opportunity for growth.* 
 - 💡 *I design, test, and improve systems by identifying weaknesses and turning them into strengths.* 
