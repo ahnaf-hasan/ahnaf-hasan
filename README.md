@@ -20,8 +20,8 @@
 
 
 ## 🚀 About Me
-- ⚡ I’m currently learning **System Architecture**  
-- 💬 Open to discussions on **Cybersecurity, IT Audit, SOC & AI**   
+- ⚡ I’m currently learning   
+- 💬 Open to discussions on **Cybersecurity**   
 - ⚡ *I love learning new things and turning every challenge into an opportunity for growth.* 
 - 💡 *I design, test, and improve systems by identifying weaknesses and turning them into strengths.* 
 
