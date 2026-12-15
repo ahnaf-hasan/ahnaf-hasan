@@ -2,16 +2,14 @@
 
 <p align="center">
   <img
-    src="https://flagcdn.com/60x45/bd.png"
-    width="45"
+    src="https://flagcdn.com/160x145/bd.png"
+    width="150"
     alt="Bangladesh Flag">
 </p>
 
 
 
-<p align="center">
-  <img src="https://gifdb.com/images/high/glitching-hacker-hacking-v56g4l1vaykmsno6.gif" alt="Glitching Hacker" width="100%" />
-</p>
+
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahnaf-hasan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
