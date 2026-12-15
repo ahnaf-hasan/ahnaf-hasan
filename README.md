@@ -1,6 +1,4 @@
-<h1 align="center">
-  This is Ahnaf Tahmid from Bangladesh
-</h1>
+
 
 <p align="center">
   <img
@@ -9,7 +7,7 @@
     alt="Bangladesh Flag">
 </p>
 
-<h2 align="center">Cybersecurity Expert</h2>
+
 
 <p align="center">
   <img src="https://gifdb.com/images/high/glitching-hacker-hacking-v56g4l1vaykmsno6.gif" alt="Glitching Hacker" width="100%" />
