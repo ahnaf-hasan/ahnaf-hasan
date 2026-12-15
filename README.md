@@ -2,8 +2,8 @@
 
 <p align="center">
   <img
-    src="https://flagcdn.com/160x145/bd.png"
-    width="150"
+    src="https://flagcdn.com/60x45/bd.png"
+    width="45"
     alt="Bangladesh Flag">
 </p>
 
